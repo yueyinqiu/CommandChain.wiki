@@ -3,4 +3,4 @@
 
 ## Main pages
 You may read them in turn.
-- [Configure a Command Chain](./Configure-a-Command-Chain)
+- [Command Chain Configuration](./Command-Chain-Configuration)
