@@ -22,4 +22,4 @@ Please check out the next page to get the details about the line types.
 
 Placeholders are supported in lines. It is implemented with `java.text.MessageFormat.format(String pattern, Object ... arguments)`, but not `PlaceholderAPI`.
 
-That means, you can use placeholders like '{1}', '{2}' in the lines, and the extra arguments of `/commandchain execute <command_chain> <extra_arguments>` will be filled in the placeholders. `{0}` will be name of the player who executes the command chain.
+That means, you can use placeholders like `{1}`, `{2}` in the lines, and the extra arguments of `/commandchain execute <command_chain> <extra_arguments>` will be filled in the placeholders. `{0}` will be name of the player who executes the command chain.
