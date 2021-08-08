@@ -13,8 +13,8 @@ Although it's called `CommandChain`, there are not only commands.
 The word before the first space(` `) of each line defines what type it is.
 
 Currently there're only two types:
-- c: command - to execute a command
-- d: delay - to delay some time before the next line
+- command - to execute a command
+- delay - to delay some time before the next line
 
 Please check out the next page to get the details about the line types.
 
