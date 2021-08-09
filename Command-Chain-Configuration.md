@@ -1,4 +1,4 @@
-The configuration files of command chains are in the directory `{pluginfolder}/commandChains`.  
+The configuration files of command chains are in the directory `{pluginfolder}/chains`.  
 The file name (without `.yml`) will be considered as the chain name.
 
 Only the files with `.yml` as its extension name will be recognized. For example `myChain.yaml` won't be loaded as a command chain configuration.
@@ -20,7 +20,7 @@ For example `/mvcreate` ([Multiverse-Core](https://dev.bukkit.org/projects/multi
 Although the plugin is called `CommandChain`, there are not only commands. (But we will keep calling them 'command's.)  
 Check out [Command Type](./Command-Type) later to get more details about the command types.
 
----
+***
 
 Placeholders are supported in lines. But don't confuse it with [PlaceholderAPI](https://www.spigotmc.org/resources/6245/).
 
@@ -29,3 +29,13 @@ That means, you can use placeholders like `{1}`, `{2}` in the lines, and the arg
 `{1}` will always be replaced by `[arg1]`, `{2}` will be replaced by `[arg2]` and the like. `{0}` will always be name of the player who executes the command chain.
 
 You can use `'{0}'` to use `{0}` as a part of the command text rather than a placeholder, and `''` will be considered as one `'`. Search with `java.text.MessageFormat.format(String pattern, Object ... arguments)` to know more.
+
+***
+
+Besides `commands` section, there are other sections in a chain configuration.
+
+`go-on-even-failure` decides whether to continue the next line when the last failed to be executed. Note that if a command causes an exception, the execution will always get stopped regardless of this section.
+
+`execute-permission` decides who can execute this chain. Set to `null` to allow everyone to use. Note that `commandchain.chains` is also required.
+
+`print-permission` decides who can print this chain. Set to `null` to allow everyone to use. Note that `commandchain.chains` is also required.
