@@ -28,4 +28,4 @@ Placeholders in the plugin is implemented with `java.text.MessageFormat.format(S
 That means, you can use placeholders like `{1}`, `{2}` in the lines, and the arguments of `/commandchain chains execute <chain> [arg1,arg2,...]` will be filled in the placeholders.  
 `{1}` will always be replaced by `[arg1]`, `{2}` will be replaced by `[arg2]` and the like. `{0}` will always be name of the player who executes the command chain.
 
-You can use `'{0}'` to place a `{0}` as a part of the command text rather than a placeholder, search with `java.text.MessageFormat.format(String pattern, Object ... arguments)` to know more.
+You can use `'{0}'` to use `{0}` as a part of the command text rather than a placeholder, and `''` will be considered as one `'`. Search with `java.text.MessageFormat.format(String pattern, Object ... arguments)` to know more.
