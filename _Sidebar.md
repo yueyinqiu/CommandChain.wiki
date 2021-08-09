@@ -7,7 +7,6 @@ You may read them in turn.
 - [Commands and Permissions](./Commands-and-Permissions)
 - [Overall Configuration](./Overall-Configuration)
 - [Command Chain Configuration](./Command-Chain-Configuration)
-- [Update Checker](./Update-Checker)
 - [Translation](./Translation)
 
 ## More
