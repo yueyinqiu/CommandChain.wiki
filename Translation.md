@@ -1,0 +1,1 @@
+You can customize the messages by editing the file 'messages.yml'.
