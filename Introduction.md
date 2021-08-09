@@ -1,16 +1,9 @@
-**CommandChain - Now execute a chain of commands in one command.**  
+This plugin allows you to run a chain of commands. But in fact and more importantly, it's not just commands, although there is only one other type currently, called `delay` so that you can have an interval between the commands.
 
 ***
 
-_**The contents could be found in the sidebar.**_  
+This plugin may seem useless, but for example when you're using the [`Calendar Events`](https://www.spigotmc.org/resources/calendar-events.35536/) plugin  and you'd like a countdown in seconds, this plugin can help you.
+
+You may visit [Use Cases](./Use-Cases) later to get more use cases. 
 
 ***
-
-Donation:
-
-It's not necessary: [github.com/yueyinqiu/yueyinqiu.github.io/wiki/Donation-Links](//github.com/yueyinqiu/yueyinqiu.github.io/wiki/Donation-Links).
-
-***
-
-Don't know how to download the plugin? Check it out here: [Download Locations](./Download-Locations).  
-_看英语吃力？直接通过下方的方式联系吧！_
