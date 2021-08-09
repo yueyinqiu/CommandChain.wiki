@@ -3,7 +3,7 @@ Here are some use cases.
 ***
 **Regenerate your resource world**
 - Pre-installed plugins: [Multiverse-Core](https://dev.bukkit.org/projects/multiverse-core), [NWorldPermissions](https://github.com/yueyinqiu/NWorldPermissions/wiki);
-- Pre-created world: 'resource_world'
+- Pre-created world: 'resource_world' as the resource world
 - Pre-created mark (NWorldPermissions): 'lobby' to the lobby
 - Create a command chain called `res_regen` with the contents like this:
 ```yaml
