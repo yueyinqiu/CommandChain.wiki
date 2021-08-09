@@ -1,6 +1,5 @@
-Here are some use cases.
-
 ***
+
 **Regenerate your resource world with player-friendly prompts and teleportations**
 - Pre-installed plugins: [Multiverse-Core](https://dev.bukkit.org/projects/multiverse-core), [NWorldPermissions](https://github.com/yueyinqiu/NWorldPermissions/wiki);
 - Pre-created world: 'resource_world' as the resource world
@@ -67,4 +66,21 @@ commands:
 ```
 - Issue `/commandchain reload chains`;
 - Issue `/commandchain chains execute res_regen`;
+- Done.
+
+***
+
+**Allow players bypass some permission limits**
+- Create a command chain called `free_cookies` with the contents like this:
+```yaml
+# free_cookies.yml
+go-on-even-failure: false
+execute-permission: null
+print-permission: 'commandchain.chains.print.free_cookies'
+commands:
+  - 'run-command give {0} cookie 64'
+```
+- Issue `/commandchain reload chains`;
+- Give your player the permission `commandchain.chains`;
+- Let your player issue `/commandchain chains execute free_cookies`;
 - Done.
