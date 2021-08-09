@@ -5,7 +5,7 @@ _**The contents could be found in the sidebar.**_
 ***
 
 Donation:  
-It's not necessary: [github.com/yueyinqiu/yueyinqiu.github.io/wiki/Donation-Links](//github.com/yueyinqiu/yueyinqiu.github.io/wiki/Donation-Links).
+It's not necessary: [github.com/yueyinqiu/yueyinqiu.github.io/wiki/Donation-Links](https://github.com/yueyinqiu/yueyinqiu.github.io/wiki/Donation-Links).
 
 ***
 
