@@ -1,13 +1,10 @@
 **CommandChain - Now execute a chain of commands in one command.**  
 
-***
-
 _**The contents could be found in the sidebar.**_  
 
 ***
 
-Donation:
-
+Donation:  
 It's not necessary: [github.com/yueyinqiu/yueyinqiu.github.io/wiki/Donation-Links](//github.com/yueyinqiu/yueyinqiu.github.io/wiki/Donation-Links).
 
 ***
