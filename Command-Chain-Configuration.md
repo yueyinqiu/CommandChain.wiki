@@ -1,25 +1,31 @@
-The configuration files of command chains are in the directory `{pluginfolder}/commandChains`. The file name (without `.yml`) will be considered as the chain name.
+The configuration files of command chains are in the directory `{pluginfolder}/commandChains`.  
+The file name (without `.yml`) will be considered as the chain name.
+
+Only the files with `.yml` as its extension name will be recognized. For example `myChain.yaml` won't be loaded as a command chain configuration.
+
+***
+
+There is an example chain by default named `example`.  
+To execute this command chain in game, just use `/commandchain chains execute example admitted 20` and you will know how it works.
+
+***
+
+The things listed in the `commands` section will be done one by one.
+
+It do wait for the returns before starting the next, but some commands will actually take effect asynchronously.  
+For example `/multiverse-core:mvcreate` will return immediately although the world haven't been completely created.
+
+***
+
+Although the plugin is called `CommandChain`, there are not only commands. (But we will keep calling them 'command's.)  
+Check out [Command Type](./Command-Type) later to get more details about the command types.
 
 ---
 
-There is an example chain by default named `example`. To execute the command chain in game, just use `/commandchain execute example` and the things listed in the `commands` section will be done one by one.
+Placeholders are supported in lines. But don't confuse it with [PlaceholderAPI](https://www.spigotmc.org/resources/6245/).
 
-It do wait for the returns before starting the next, but some commands will actually take effect asynchronously. For example `/multiverse-core:mvcreate` will return immediately although the world haven't been completely created.
+Placeholders in the plugin is implemented with `java.text.MessageFormat.format(String pattern, Object ... arguments)`.  
+That means, you can use placeholders like `{1}`, `{2}` in the lines, and the arguments of `/commandchain chains execute <chain> [arg1,arg2,...]` will be filled in the placeholders.  
+`{1}` will always be replaced by `[arg1]`, `{2}` will be replaced by `[arg2]` and the like. `{0}` will always be name of the player who executes the command chain.
 
----
-
-Although it's called `CommandChain`, there are not only commands.
-
-The word before the first space(` `) of each line defines what type it is.
-
-Currently there're only two types:
-- command - to execute a command
-- delay - to delay some time before the next line
-
-Please check out the next page to get the details about the line types.
-
----
-
-Placeholders are supported in lines. It is implemented with `java.text.MessageFormat.format(String pattern, Object ... arguments)`, but not `PlaceholderAPI`.
-
-That means, you can use placeholders like `{1}`, `{2}` in the lines, and the extra arguments of `/commandchain execute <command_chain> <extra_arguments>` will be filled in the placeholders. `{0}` will be name of the player who executes the command chain.
+You can use `'{0}'` to place a `{0}` as a part of the command text rather than a placeholder, search with `java.text.MessageFormat.format(String pattern, Object ... arguments)` to know more.
