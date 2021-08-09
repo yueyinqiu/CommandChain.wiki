@@ -2,6 +2,6 @@ This plugin allows you to run a chain of commands. But in fact and more importan
 
 ***
 
-This plugin may seem useless, but for example when you're using [`Calendar Events`](https://www.spigotmc.org/resources/calendar-events.35536/) and you'd like a countdown in seconds to notify your players, this plugin can help you.
+This plugin may seem useless, but for example when you're using [Calendar Events](https://www.spigotmc.org/resources/calendar-events.35536/) and you'd like a countdown in seconds to notify your players, this plugin can help you.
 
 You may visit [Use Cases](./Use-Cases) later to find more use cases. 
