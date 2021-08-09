@@ -34,7 +34,7 @@ You can use `'{0}'` to use `{0}` as a part of the command text rather than a pla
 
 Besides `commands` section, there are other sections in a chain configuration.
 
-`go-on-even-failure` decides whether to continue the next line when the last failed to be executed. Note that if a command causes an exception, the execution will always get stopped regardless of this section.
+`go-on-even-failure` decides whether to continue the next line when the last failed to be executed.
 
 `execute-permission` decides who can execute this chain. Set to `null` to allow everyone to use. Note that `commandchain.chains` is also required.
 
