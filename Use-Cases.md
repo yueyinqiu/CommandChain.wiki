@@ -1,7 +1,7 @@
 Here are some use cases.
 
 ***
-**Regenerate your resource world**
+**Regenerate your resource world with player-friendly prompts and teleportations**
 - Pre-installed plugins: [Multiverse-Core](https://dev.bukkit.org/projects/multiverse-core), [NWorldPermissions](https://github.com/yueyinqiu/NWorldPermissions/wiki);
 - Pre-created world: 'resource_world' as the resource world
 - Pre-created mark (NWorldPermissions): 'lobby' to the lobby
