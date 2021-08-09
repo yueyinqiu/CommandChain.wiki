@@ -11,6 +11,6 @@ The command will be executed by console. You can use `execute` command (Minecraf
 
 ***
 **`delay`**  
-Use this type if you want to delay some time before the next line. The time is in ['game tick'](https://minecraft.gamepedia.com/Tick#Game_tick)s
+Use this type if you want to delay some time before the next line. The time is in [`game tick`](https://minecraft.gamepedia.com/Tick#Game_tick)s
 
 
