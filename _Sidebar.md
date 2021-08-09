@@ -5,7 +5,7 @@
 You may read them in turn.
 - [Introduction](./Introduction)
 - [Commands and Permissions](./Commands-and-Permissions)
-- [Overall Configuration](./Overall-Configuration)
+- [General Configuration](./General-Configuration)
 - [Command Chain Configuration](./Command-Chain-Configuration)
 - [Translation](./Translation)
 
