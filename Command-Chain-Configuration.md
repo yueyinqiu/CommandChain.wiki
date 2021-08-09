@@ -13,7 +13,7 @@ To execute this command chain in game, just use `/commandchain chains execute ex
 The things listed in the `commands` section will be done one by one.
 
 It do wait for the returns before starting the next, but some commands will actually take effect asynchronously.  
-For example `/multiverse-core:mvcreate` will return immediately although the world haven't been completely created.
+For example `/mvcreate` ([Multiverse-Core](https://dev.bukkit.org/projects/multiverse-core)) will return immediately although the world haven't been completely created.
 
 ***
 
