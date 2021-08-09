@@ -7,10 +7,7 @@ Here are some use cases.
 - Pre-created mark (NWorldPermissions): 'lobby' to the lobby
 - Create a command chain called `res_regen` with the contents like this:
 ```yaml
-# example.yml
-
-# Please check out our wiki to learn more: https://github.com/yueyinqiu/CommandChain/wiki
-
+# res_regen.yml
 go-on-even-failure: false
 execute-permission: 'commandchain.chains.execute.res_regen'
 print-permission: 'commandchain.chains.print.res_regen'
