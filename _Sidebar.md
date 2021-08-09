@@ -7,6 +7,7 @@ You may read them in turn.
 - [Commands and Permissions](./Commands-and-Permissions)
 - [General Configuration](./General-Configuration)
 - [Command Chain Configuration](./Command-Chain-Configuration)
+- [Command Type](./Command-Type)
 - [Translation](./Translation)
 
 ## More
