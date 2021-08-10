@@ -1,3 +1,39 @@
+**Allow players to bypass some permission limits**
+- Create a command chain called `free_cookies` with the contents like this
+```yaml
+# free_cookies.yml
+go-on-even-failure: false
+execute-permission: null
+print-permission: 'commandchain.chains.print.free_cookies'
+commands:
+  - 'run-command give {0} cookie 64'
+```
+- Issue `/commandchain reload chains`
+- Give your player the permission `commandchain.chains`
+- Let your player issue `/commandchain chains execute free_cookies`
+- Done
+
+***
+
+**Do broadcast repeatedly**
+- Create a command chain called `broadcast` with the contents like this
+```yaml
+# broadcast.yml
+go-on-even-failure: false
+execute-permission: 'commandchain.chains.execute.broadcast'
+print-permission: 'commandchain.chains.print.broadcast'
+commands:
+  - 'run-command say Welcome to my server!'
+  - 'delay 1200'
+  - 'run-command commandchain chains execute broadcast'
+```
+- Issue `/commandchain reload chains`
+- Let your player issue `/commandchain chains execute broadcast`
+- Done
+- (If you want to stop the broadcast, just remove the last line and reload the chains)
+
+***
+
 **Regenerate your resource world with player-friendly prompts and teleportations**
 - Pre-installed plugins: [Multiverse-Core](https://dev.bukkit.org/projects/multiverse-core), [NWorldPermissions](https://github.com/yueyinqiu/NWorldPermissions/wiki)
 - Pre-created world: 'resource_world' as the resource world
@@ -65,39 +101,3 @@ commands:
 - Issue `/commandchain reload chains`
 - Issue `/commandchain chains execute res_regen`
 - Done
-
-***
-
-**Allow players bypass some permission limits**
-- Create a command chain called `free_cookies` with the contents like this
-```yaml
-# free_cookies.yml
-go-on-even-failure: false
-execute-permission: null
-print-permission: 'commandchain.chains.print.free_cookies'
-commands:
-  - 'run-command give {0} cookie 64'
-```
-- Issue `/commandchain reload chains`
-- Give your player the permission `commandchain.chains`
-- Let your player issue `/commandchain chains execute free_cookies`
-- Done
-
-***
-
-**Do broadcast repeatedly**
-- Create a command chain called `broadcast` with the contents like this
-```yaml
-# broadcast.yml
-go-on-even-failure: false
-execute-permission: 'commandchain.chains.execute.broadcast'
-print-permission: 'commandchain.chains.print.broadcast'
-commands:
-  - 'run-command say Welcome to my server!'
-  - 'delay 1200'
-  - 'run-command commandchain chains execute broadcast'
-```
-- Issue `/commandchain reload chains`
-- Let your player issue `/commandchain chains execute broadcast`
-- Done
-- (If you want to stop the broadcast, just remove the last line and reload the chains)
