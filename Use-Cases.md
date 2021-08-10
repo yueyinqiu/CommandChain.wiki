@@ -82,3 +82,21 @@ commands:
 - Give your player the permission `commandchain.chains`
 - Let your player issue `/commandchain chains execute free_cookies`
 - Done
+
+***
+
+**Do broadcast repeatedly**
+- Create a command chain called `broadcast` with the contents like this
+```yaml
+# broadcast.yml
+go-on-even-failure: false
+execute-permission: 'commandchain.chains.execute.broadcast'
+print-permission: 'commandchain.chains.print.broadcast'
+commands:
+  - 'run-command say Welcome to my server!'
+  - 'delay 1200'
+  - 'run-command commandchain chains execute broadcast'
+```
+- Issue `/commandchain reload chains`
+- Let your player issue `/commandchain chains execute broadcast`
+- Done
