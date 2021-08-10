@@ -89,7 +89,7 @@ commands:
 
   # To start regeneration.
   - 'run-command say Resource world is getting regenerating.'
-  - 'run-command mvregen resource_world -s --keep-gamerules'
+  - 'run-command mvregen resource_world --keep-gamerules'
   - 'run-command mvconfirm'
   # A long delay to make sure the world have been regenerated before the next commands.
   - 'delay 1200'
