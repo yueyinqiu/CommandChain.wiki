@@ -82,3 +82,25 @@ commands:
 - Give your player the permission `commandchain.chains`
 - Let your player issue `/commandchain chains execute free_cookies`
 - Done
+
+***
+
+**Countdown before a command**
+- Create a command chain called `countdown` with the contents like this
+```yaml
+# countdown.yml
+go-on-even-failure: false
+execute-permission: 'commandchain.chains.execute.countdown'
+print-permission: 'commandchain.chains.print.countdown'
+commands:
+  - 'run-command say 3'
+  - 'delay 50'
+  - 'run-command say 2'
+  - 'delay 50'
+  - 'run-command say 1'
+  - 'delay 50'
+  - 'run-command {1}'
+```
+- Issue `/commandchain reload chains`
+- Let your player issue `/commandchain chains execute countdown say it's just a meaningless countdown!`
+- Done
