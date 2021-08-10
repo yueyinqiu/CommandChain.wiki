@@ -1,4 +1,4 @@
-**Allow players to bypass some permission limits**
+**Allow players to have free_cookies**
 - Create a command chain called `free_cookies` with the contents like this
 ```yaml
 # free_cookies.yml
