@@ -100,3 +100,4 @@ commands:
 - Issue `/commandchain reload chains`
 - Let your player issue `/commandchain chains execute broadcast`
 - Done
+- (If you want to stop the broadcast, just remove the last line and reload the chains)
